@@ -8,7 +8,7 @@ It is provided here "as is" and without any sort of warrenty concerning correctn
 ### Install and start
 
 1. Get the MicroZirkFreqAnalyzer_1_4.zip file frome here: [https://github.com/eckertst/MicroZirkFreqAnalyzer/tree/main](https://github.com/eckertst/MicroZirkFreqAnalyzer/tree/main) and unzip it in any Folder ("your folder") on your computer. 
-2. Go to your folder and run the jar-file MikroZirkFreqAnalyzer1.1.jar there (It's still named 1.1 because my versening is not very professional...) In Windows a double click should do or rightclick and open with java. If this doesn't work try the command line with `java -jar PathToYourFolder\MikroZirkFreqAnalyzer1.1.jar`
+2. Go to your folder and run the jar-file MikroZirkFreqAnalyzer1.1.jar there (It's still named 1.1 because my versioning is not very professional...) In Windows a double click should do or rightclick and open with java. If this doesn't work try the command line with `java -jar PathToYourFolder\MikroZirkFreqAnalyzer1.1.jar`
 
 ### Load Data
 The data has to be in a textfile (name.txt oder name.asc), just one number per line. Decimal seperator has to be a point, no comma. Perhaps there are some single lines with rubbish in your data. That's no problem: The app will replace such single line errors by the number in the line before. 
