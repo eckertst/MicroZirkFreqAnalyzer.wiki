@@ -11,8 +11,8 @@ It is provided here "as is" and without any sort of warrenty concerning correctn
 2. Go to your folder and run the jar-file MikroZirkFreqAnalyzer1.1.jar there (It's still named 1.1 because my versioning is not very professional...) In Windows a double click should do or rightclick and open with java. If this doesn't work try the command line with `java -jar PathToYourFolder\MikroZirkFreqAnalyzer1.1.jar`
 
 ### Load Data
-The data has to be in a textfile (name.txt oder name.asc), just one number per line. Decimal seperator has to be a point, no comma. Perhaps there are some single lines with rubbish in your data. That's no problem: The app will replace such single line errors by the number in the line before. 
-If possible the number of values should be a little bit smaller (about 10) than a power of two. Then the Fast Fourier Transform algorithm works best. (It can only process exactly a power of two values in fact, therefore the program fills up with zeroes up to the next Power of two, if the number doesn't match. So, if you stay slightly below one of these numbers (1024, 2048, 4096, 8192, 16384, 32768 or 65536) you avoid thousands of additional zeroes that could disturb the analysis.
+The data has to be in a textfile (name.txt oder name.asc), just one number per line. Decimal seperator has to be a point, no comma. Perhaps there are some single lines with rubbish in your data. That's no problem: The app will replace such errors by the value in the line before. With a high sample rate this doesn't corrupt the data too much.
+If possible, the number of values should be a little bit smaller (about 10) than a power of two. The Fast Fourier Transform algorithm which is used for frequency analysis works only with exactly a power of two values. Therefore the program fills up with zeroes up to the next power of two, if the number doesn't match. So, if you stay slightly below one of these numbers (1024, 2048, 4096, 8192, 16384, 32768 or 65536) you avoid thousands of additional zeroes that could disturb the analysis.
         
 ### Adjustments
 
