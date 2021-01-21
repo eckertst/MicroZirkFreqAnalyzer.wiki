@@ -18,19 +18,19 @@ If possible, the number of values should be a little bit smaller (about 10) than
 ### Adjustments
 
 1. Replace Outliers<br>
-outliers can be recognized automatically or manually. They are replaced by the value before. 
-automatically: the smaller you choose the tolerance value  (Standard 3) the stricter the filter works. If a data graph looks "cut off", just take a higher tolerance to get the maxima into your image. If the data graph consists mainly of vertical lines you have to choose a smaller value because the outliers (vertical lines) give the picture a false scaling.
-manuelly: Just give a upper and a lower bound for the values.
+outliers can be recognized automatically or manually. They are replaced by the value before.<br> 
+automatically: the smaller you choose the tolerance value  (Standard 3) the stricter the filter works. If a data graph looks "cut off", just take a higher tolerance to get the maxima into your image. If the data graph consists mainly of vertical lines you have to choose a smaller value because the outliers (vertical lines) give the picture a false scaling.<br>
+manually: Just give a upper and a lower bound for the values.
 
 2. Sampling Rate<br>
 That is the frequency of the recording you have done with some LDF equipment. (Values per second)
 
 3. Zoom transformed data to ... % of full range<br>
-The frequencies in bloodflow velocity are low (f < 1,5 1/s). So here you can choose how much of the full frequency range shall be shown after transformation. Of course you can zoom in and out later. 
+The frequencies in blood flow velocity are low (f < 1,5 1/s). So here you can choose how much of the full frequency range shall be shown after transformation. Of course you can zoom in and out later. 
 
 4. Remove Bias from Data<br>
 Bias here means the shift of the oscillation away from the x-axis. So removing the bias gives you a graph oscillating around the x-axis.
-If you just want to see the orignial data, don't remove the bias.
+If you just want to see the origial data, don't remove the bias.
 Bit if you want to do a frequency analysis, you should remove it to make the FFT-algorithm  work better.
 
 ### Zoom/Shift and mark
