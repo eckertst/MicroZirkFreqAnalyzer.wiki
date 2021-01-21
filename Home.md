@@ -34,9 +34,9 @@ If you just want to see the origial data, don't remove the bias. But if you want
 
 ### Zoom/Shift and mark
 
-In the area of the window, where the data is shown, you can change between the two modes zoom/shift and mark. Mark is the default.
+In the area of the window, where the original data is shown, you can change between the two modes zoom/shift and mark. Mark is the default.
 You can save the marked area as a new text file (save as, under the graph). The transform is always done on the complete data sample, not only on the marked area.
-In zomm/shift mode you can zoom with the mouse wheel and shift by left-drag.
+In zomm/shift mode you can zoom with the mouse wheel and shift by left-drag. The frequency area is always in zoom/shift mode.
 
 ### Test the app
 
