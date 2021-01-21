@@ -36,11 +36,11 @@ If you just want to see the origial data, don't remove the bias. But if you want
 
 In the area of the window, where the original data is shown, you can change between the two modes zoom/shift and mark. Mark is the default.
 You can save the marked area as a new text file (save as, under the graph). The transform is always done on the complete data sample, not only on the marked area.
-In zomm/shift mode you can zoom with the mouse wheel and shift by left-drag. The frequency area is always in zoom/shift mode.
+In zoom/shift mode you can zoom with the mouse wheel and shift by left-drag. The frequency area is always in zoom/shift mode.
 
 ### Do the analysis
 
-In the menu choos _Transformation_ and click on _fast sine transformation_. There are different types of FFT-algorithms. Fast sine is one of them and the only one implemented here.
+In the menu choose _Transformation_ and click on _fast sine transformation_. There are different types of FFT-algorithms. Fast sine is one of them and the only one implemented here.
 
 ### Test the app
 
