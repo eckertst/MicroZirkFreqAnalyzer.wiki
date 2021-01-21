@@ -23,7 +23,7 @@ Outliers can be recognized automatically or manually. They are replaced by the v
 * manually: Just give a upper and a lower bound for the values.
 
 2. Sampling Rate<br>
-That is the frequency of the recording you have done with some LDF equipment. (Values per second)
+That is the frequency of the recording you have done with some LDF equipment (Values per second). With a false value here the Presentation of the data on the time axis and the frequency analysis will be completely incorrect!
 
 3. Zoom transformed data to ... % of full range<br>
 The frequencies in blood flow velocity are low (f < 1,5 1/s). So here you can choose how much of the full frequency range shall be shown after transformation. Of course you can zoom in and out later. 
