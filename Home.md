@@ -29,9 +29,8 @@ That is the frequency of the recording you have done with some LDF equipment (Va
 The frequencies in blood flow velocity are low (f < 1,5 1/s). So here you can choose how much of the full frequency range shall be shown after transformation. Of course you can zoom in and out later. 
 
 4. Remove Bias from Data<br>
-Bias here means the shift of the oscillation away from the x-axis. So removing the bias gives you a graph oscillating around the x-axis.
-If you just want to see the origial data, don't remove the bias.
-Bit if you want to do a frequency analysis, you should remove it to make the FFT-algorithm  work better.
+Bias here means the shift of the oscillation away from the x-axis. So removing the bias gives you a graph oscillating around the x-axis as assumed for the FFT-algorithm.<br>
+If you just want to see the origial data, don't remove the bias. But if you want to do a frequency analysis, you should remove it to make the FFT-algorithm  work correctly.
 
 ### Zoom/Shift and mark
 
