@@ -44,4 +44,8 @@ In the menu choose _Transformation_ and click on _fast sine transformation_. The
 
 ### Test the app
 
-If you want to test the app, just simulate some data with excel. There you can use the sine function to generate a data sample with several superimposed oscillations with known frequencies and amplitudes. Then export it as txt-file and analyze it with the app. This should work very well. But the peaks in frequency graph are very sharp, so you have to zoom in a lot, to find them.
+We have also put some data samples from our LDF-Recordings into the zip. You may use them to see how the program works.
+
+If you want to test the app, just simulate some data with excel. There you can use the sine function to generate a data sample with several superimposed oscillations with known frequencies and amplitudes. Then export that sample as txt-file and analyze it with the app. This should work very well. But the peaks of the frequency graph are very sharp, so you have to zoom in a lot, to find them.
+
+
