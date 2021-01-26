@@ -51,3 +51,4 @@ If you want to test the app, just simulate some data with excel. There you can u
 ## How to get the source code
 
 If you want to take a look at the source code ore clone it to change the application for your own purposes go here: [https://github.com/eckertst/MicroZirkFreqAnalyzer/tree/master](https://github.com/eckertst/MicroZirkFreqAnalyzer/tree/master) Make sure to get the "master" branch not the "main".
+You'll find a javadoc.zip there which was automatically generated. It was not maintained consequently during programming but it might be of some help nevertheless. Unzip it and open the index.html with your browser.
