@@ -48,4 +48,6 @@ We have also put some data samples from our LDF-Recordings into the zip. You may
 
 If you want to test the app, just simulate some data with excel. There you can use the sine function to generate a data sample with several superimposed oscillations with known frequencies and amplitudes. Then export that sample as txt-file and analyze it with the app. This should work very well. But the peaks of the frequency graph are very sharp, so you have to zoom in a lot, to find them.
 
+## How to get the source code
 
+If you want to take a look at the source code ore clone it to change the application for your own purposes go here: [https://github.com/eckertst/MicroZirkFreqAnalyzer/tree/master](https://github.com/eckertst/MicroZirkFreqAnalyzer/tree/master) Make sure to get the "master" branch not the "main".
