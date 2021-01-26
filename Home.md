@@ -1,7 +1,7 @@
 # Welcome to the MicroZirkFreqAnalyzer wiki!
 
-MicroZirkFreqAnalyzer is a Java Application written by me (Stefan Eckert) to provide a simple-to-use tool for frequency analysis of blood flow velocity data collected by laser doppler flowmetry (LDF). 
-It is provided here "as is" and without any sort of warrenty concerning correctness or usability or anything else. It is published under [creative commons license](https://github.com/eckertst/MicroZirkFreqAnalyzer/blob/main/LICENSE). You are allowed and invited to use, change or expend it according to this license.
+MicroZirkFreqAnalyzer is a Java Application written by me (Stefan Eckert) to provide a simple-to-use tool for frequency analysis of blood flow velocity data collected by laser doppler flowmetry (LDF). It uses parts of the package commons-math3-3.6.1.
+It is provided here "as is" and without any sort of warranty concerning correctness or usability or anything else. It is published under [Apache License v2.0](https://github.com/eckertst/MicroZirkFreqAnalyzer/blob/main/LICENSE). You are allowed and invited to use, change or expend it according to this license.
 
 ## How to use the App
 
